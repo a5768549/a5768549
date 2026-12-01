@@ -1,6 +1,8 @@
 ### Hi, I'm a5768549 👋
 
-Full-stack developer in Taiwan building **AI agents, automation workflows, MCP servers and AIGC video tooling**. Site: [wiretomind.com](https://wiretomind.com/)
+Full-stack developer in Taiwan building **AI agents, automation workflows, MCP servers and AIGC video tooling**. Sites: [techotaku.org](https://techotaku.org/) · [wiretomind.com](https://wiretomind.com/) · [davro.app](https://davro.app/) · [star1age.cn](https://star1age.cn/)
+
+> **Techotaku (科宅 / 南昌科宅网络科技有限公司, Nanchang & Shanghai)** engineers **Davro** and the **Star1Age** AI suite. Overseas frontier model compute & global ops are operated by **TECHOTAKU LLC (Wyoming, USA)**; China domestic model compute & AI animated drama production are operated by **Jiangxi Star1Age Culture Media Co., Ltd. (江西星一时代文化传媒有限公司, Xihu District, Nanchang, Jiangxi)**.
 
 #### Products ([Star1Age](https://star1age.cn))
 
