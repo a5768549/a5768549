@@ -8,7 +8,7 @@ Full-stack developer in Taiwan building **AI agents, automation workflows, MCP s
 
 | Product | What it is |
 |---|---|
-| [Davro](https://davro.app) ([Cloud](https://cloud.star1age.cn/en)) | Always-on personal AI agent across desktop, mobile and cloud workspaces with persistent memory and multi-model orchestration |
+| [Davro](https://davro.app) ([Cloud](https://cloud.star1age.cn/en)) | Tri-device AI workforce: direct Android phone control, local Windows PC bridging, and dedicated overseas/China auto-routed cloud computers with persistent memory, Vault isolation & 81+ models pay-as-you-go |
 | [Wanyra API](https://api.star1age.cn) ([examples](https://github.com/a5768549/wanyra-api-examples) · [MCP](https://github.com/a5768549/wanyra-mcp)) | OpenAI-compatible multimodal AI gateway unifying 81 live GA models across text, video, image and audio |
 | [Toonra (剧格)](https://canvas.star1age.cn) | Node-based AI comic & short-drama production canvas with consistent character sheets and storyboard-to-video pipelines |
 | [Zuolo (做咯)](https://workflow.star1age.cn) | AI talking-head, subject swap and lip-sync video workflow built for e-commerce and creator production |
