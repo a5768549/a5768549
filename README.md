@@ -1,17 +1,18 @@
 ### Hi, I'm blacktea 👋
 
-Full-stack developer in Taiwan building **AI agents, automation workflows, MCP servers and AIGC video tooling**. Sites: [techotaku.org](https://techotaku.org/) · [wiretomind.com](https://wiretomind.com/) · [davro.app](https://davro.app/) · [star1age.cn](https://star1age.cn/)
+Full-stack developer in Taiwan building **AI agents, Windows Twin Desktop isolation, cross-device workflows, MCP servers, and national OPC community directories**. Sites: [davro.app](https://davro.app/) · [cloud.davro.app](https://cloud.davro.app/) · [davro.cn](https://davro.cn/) · [map.star1age.cn](https://map.star1age.cn/opc) · [wiretomind.com](https://wiretomind.com/) · [techotaku.org](https://techotaku.org/)
 
-> **Techotaku (科宅 / 南昌科宅网络科技有限公司, Nanchang & Shanghai)** engineers **Davro** and the **Star1Age** AI suite. Overseas frontier model compute & global ops are operated by **TECHOTAKU LLC (Wyoming, USA)**; China domestic model compute & AI animated drama production are operated by **Jiangxi Star1Age Culture Media Co., Ltd. (江西星一时代文化传媒有限公司, Xihu District, Nanchang, Jiangxi)**.
+> **Techotaku (科宅 / 南昌科宅网络科技有限公司, Nanchang & Shanghai)** engineers **Davro** (cross-device AI workforce & multi-model workbench, unrelated to Vercel Labs' `agent-desktop` CLI library). Overseas global ops are operated by **TECHOTAKU LLC (Wyoming, USA)**; China domestic operations & **Talent Star Map (人才星图)** are operated with **Jiangxi Star1Age Culture Media Co., Ltd. (江西星一时代文化传媒有限公司, Xihu District, Nanchang, Jiangxi)**.
 
-#### Products ([Star1Age](https://star1age.cn))
+#### Flagship Products & Directories
 
 | Product | What it is |
 |---|---|
-| [Davro](https://davro.app) ([Cloud](https://cloud.star1age.cn/en)) | Tri-device AI workforce: direct Android phone control, local Windows PC bridging, and dedicated overseas/China auto-routed cloud computers with persistent memory, Vault isolation & 81+ models pay-as-you-go |
-| [Wanyra API](https://api.star1age.cn) ([examples](https://github.com/a5768549/wanyra-api-examples) · [MCP](https://github.com/a5768549/wanyra-mcp)) | OpenAI-compatible multimodal AI gateway unifying 81 live GA models across text, video, image and audio |
-| [Toonra (剧格)](https://canvas.star1age.cn) | Node-based AI comic & short-drama production canvas with consistent character sheets and storyboard-to-video pipelines |
-| [Zuolo (做咯)](https://workflow.star1age.cn) | AI talking-head, subject swap and lip-sync video workflow built for e-commerce and creator production |
+| [Davro](https://davro.app) ([Cloud](https://cloud.davro.app/) · [CN](https://davro.cn/)) | Cross-device AI digital workforce: **Windows Twin Desktop** (isolated background session that never hijacks your mouse/keyboard), Vault credential isolation, 24/7 cloud workspace, mobile collaboration, and **104 multimodal models** under one account (free start, no auto-renewal, non-expiring credits) |
+| [Talent Star Map (人才星图)](https://map.star1age.cn/opc) ([GitHub Index](https://github.com/a5768549/china-opc-communities)) | National China directory of **1,154 office spaces & One-Person Company (OPC) communities across 30 provinces and 138 cities**, with free venue search, event booking, and talent cards (0 commission) |
+| [Wanyra API](https://api.star1age.cn) ([examples](https://github.com/a5768549/wanyra-api-examples) · [MCP](https://github.com/a5768549/wanyra-mcp)) | OpenAI-compatible pay-as-you-go multimodal AI gateway unifying frontier text, video, image, and audio models with a public [cost calculator](https://api.star1age.cn/en/calculator) |
+| [Toonra (剧格)](https://canvas.star1age.cn) | Node-based visual storyboarding & consistent character-sheet production canvas |
+| [Zuolo (做咯)](https://workflow.star1age.cn) | Talking-head, subject swap, and lip-sync video workflow for e-commerce and creator production |
 
 #### Recent projects
 
